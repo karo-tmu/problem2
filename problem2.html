@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Problem 2 – Tailwind CSS on GitHub Pages</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body { padding: 40px; }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+<div class="max-w-4xl mx-auto">
+
+    <h1 class="text-4xl font-bold text-blue-700 mb-6">
+        Problem 2 – Using Tailwind CSS and Hosting on GitHub Pages
+    </h1>
+
+    <!-- Section 1 -->
+    <div class="bg-white shadow p-6 mb-6 border-l-4 border-blue-500">
+        <h2 class="text-2xl font-semibold mb-3 text-blue-600">1. Installing the Framework (Tailwind CSS)</h2>
+
+        <p class="mb-3">
+            For this assignment, I chose the <strong>Tailwind CSS</strong> framework. The main reasons were:
+        </p>
+
+        <ul class="list-disc pl-6 mb-3">
+            <li>It works instantly using a CDN (no installation required)</li>
+            <li>No backend dependencies</li>
+            <li>Perfect for hosting on static sites like GitHub Pages</li>
+        </ul>
+
+        <p class="mb-3">To install Tailwind CSS, I did the following:</p>
+
+        <ol class="list-decimal pl-6">
+            <li>Created a new HTML file called <strong>problem2.html</strong>.</li>
+            <li>Added the official Tailwind CDN link inside the <code>&lt;head&gt;</code> tag:</li>
+        </ol>
+
+        <pre class="bg-gray-900 text-green-300 p-3 mt-3 rounded">
+&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;
+        </pre>
+
+        <p class="mt-3">
+            Using the CDN allowed me to start writing Tailwind classes immediately.
+        </p>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="bg-white shadow p-6 mb-6 border-l-4 border-green-500">
+        <h2 class="text-2xl font-semibold mb-3 text-green-600">2. Building the Page</h2>
+
+        <p class="mb-3">
+            I built the webpage entirely with HTML and Tailwind utility classes.
+            These classes let me control colors, spacing, borders, alignment, and layouts directly in the markup.
+        </p>
+
+        <p>The main design steps:</p>
+
+        <ul class="list-disc pl-6 mb-3">
+            <li>Used <code>max-w-4xl mx-auto</code> to center the content</li>
+            <li>Used <code>bg-white shadow p-6</code> to create card-style sections</li>
+            <li>Used <code>text-blue-700</code> and <code>text-2xl</code> for headings</li>
+            <li>Added clean spacing with <code>mb-6</code>, <code>mt-4</code>, and <code>p-4</code></li>
+        </ul>
+
+        <p>A small example component:</p>
+
+        <pre class="bg-gray-900 text-green-300 p-3 rounded">
+&lt;div class="bg-white shadow p-4 rounded"&gt;
+    &lt;p class="text-gray-700"&gt;This is a Tailwind component.&lt;/p&gt;
+&lt;/div&gt;
+        </pre>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="bg-white shadow p-6 mb-6 border-l-4 border-red-500">
+        <h2 class="text-2xl font-semibold mb-3 text-red-600">3. Hosting the Page on GitHub Pages</h2>
+
+        <p class="mb-3">To host the webpage online, I used <strong>GitHub Pages</strong>. The hosting process was:</p>
+
+        <ol class="list-decimal pl-6 mb-3">
+            <li>I created a new GitHub repository named <strong>problem2</strong>.</li>
+            <li>I uploaded my <strong>problem2.html</strong> file to the repository.</li>
+            <li>Under the repository settings, I opened <strong>Pages</strong>.</li>
+            <li>I selected the branch <strong>main</strong> and the folder <strong>root</strong>.</li>
+            <li>GitHub generated a public URL for my page.</li>
+        </ol>
+
+        <p>
+            Once GitHub Pages processed the deployment, the page was accessible online.
+            This confirmed that the Tailwind CDN loaded properly and the layout displayed correctly.
+        </p>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="bg-white shadow p-6 mb-6 border-l-4 border-yellow-500">
+        <h2 class="text-2xl font-semibold mb-3 text-yellow-600">4. Difficulties & Solutions</h2>
+
+        <ul class="list-disc pl-6 mb-3">
+            <li class="mb-2">
+                <strong>Issue:</strong> Page did not load styles after uploading to GitHub Pages.  
+                <br>
+                <strong>Cause:</strong> I forgot to save the HTML file at the repository root.  
+                <br>
+                <strong>Fix:</strong> Moved <code>problem2.html</code> to the main directory.
+            </li>
+
+            <li class="mb-2">
+                <strong>Issue:</strong> Text looked too wide on large screens.  
+                <br>
+                <strong>Fix:</strong> I wrapped everything with <code>max-w-4xl mx-auto</code>.
+            </li>
+
+            <li class="mb-2">
+                <strong>Issue:</strong> Cards had no spacing between them.  
+                <br>
+                <strong>Fix:</strong> Added <code>mb-6</code> spacing utilities.
+            </li>
+        </ul>
+
+        <p>
+            After these adjustments, the page displayed exactly as intended and worked both locally and on GitHub Pages.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
